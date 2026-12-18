@@ -52,6 +52,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0295-find-median-from-data-stream) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
 
 <!-- COMMITDSA_START -->
