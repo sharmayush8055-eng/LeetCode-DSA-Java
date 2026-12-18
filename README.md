@@ -49,7 +49,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Basic/School | Rank / Score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/Aysharma12/) | 96 | 55 | 38 | 3 | - | #1,822,368 |
-| [GeeksforGeeks](https://www.geeksforgeeks.org/profile/sharmayuebkm) | 70 | 30 | 26 | 1 | 13 | Score: 192 |
-| **Total** | **166** | **85** | **64** | **4** | **13** | - |
+| [LeetCode](https://leetcode.com/u/Aysharma12/) | 97 | 55 | 38 | 4 | - | #1,822,368 |
+| [GeeksforGeeks](https://www.geeksforgeeks.org/profile/sharmayuebkm) | 71 | 30 | 27 | 1 | 13 | Score: 196 |
+| **Total** | **168** | **85** | **65** | **5** | **13** | - |
 <!-- COMMITDSA_END -->
