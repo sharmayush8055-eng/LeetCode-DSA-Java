@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0197-rising-temperature) |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0595-big-countries](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0595-big-countries) |
 | [1068-product-sales-analysis-i](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1068-product-sales-analysis-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
