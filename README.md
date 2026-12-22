@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0035-search-insert-position) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0347-top-k-frequent-elements) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -73,6 +74,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1934-confirmation-rate) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
 
 <!-- COMMITDSA_START -->
