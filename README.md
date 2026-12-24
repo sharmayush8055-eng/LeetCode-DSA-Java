@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0347-top-k-frequent-elements) |
 | [3731-find-missing-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/3731-find-missing-elements) |
 ## Divide and Conquer
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0347-top-k-frequent-elements) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -91,6 +93,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
 
 <!-- COMMITDSA_START -->
