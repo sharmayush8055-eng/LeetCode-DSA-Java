@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0035-search-insert-position) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0347-top-k-frequent-elements) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0347-top-k-frequent-elements) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [3731-find-missing-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/3731-find-missing-elements) |
 ## Divide and Conquer
 |  |
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0347-top-k-frequent-elements) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3731-find-missing-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/3731-find-missing-elements) |
 ## Heap (Priority Queue)
@@ -58,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0295-find-median-from-data-stream) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0532-k-diff-pairs-in-an-array) |
 ## Design
 |  |
 | ------- |
@@ -87,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0035-search-insert-position) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Matrix
