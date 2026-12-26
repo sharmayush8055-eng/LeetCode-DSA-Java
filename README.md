@@ -118,7 +118,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Basic/School | Rank / Score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/Aysharma12/) | 125 | 75 | 44 | 6 | - | #1,499,081 |
+| [LeetCode](https://leetcode.com/u/Aysharma12/) | 126 | 76 | 44 | 6 | - | #1,445,804 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/profile/sharmayuebkm) | 75 | 30 | 28 | 1 | 16 | Score: 203 |
-| **Total** | **200** | **105** | **72** | **7** | **16** | - |
+| **Total** | **201** | **106** | **72** | **7** | **16** | - |
 <!-- COMMITDSA_END -->
