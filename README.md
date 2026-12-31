@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0389-find-the-difference) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [3731-find-missing-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/3731-find-missing-elements) |
 ## Divide and Conquer
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0389-find-the-difference) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3731-find-missing-elements](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/3731-find-missing-elements) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0389-find-the-difference) |
 ## Sliding Window
 |  |
 | ------- |
@@ -125,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0136-single-number) |
+| [0389-find-the-difference](https://github.com/sharmayush8055-eng/LeetCode-DSA-Java/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
 
 <!-- COMMITDSA_START -->
